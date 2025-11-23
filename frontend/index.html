@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Gateway Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Checkout</h1>
+    <form id="checkout-form">
+      <input type="number" id="amount" placeholder="Amount" required min="1">
+      <select id="currency">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+      </select>
+      <button type="submit">Pay</button>
+    </form>
+    <div id="status"></div>
+    <div id="transaction" style="margin-top:18px;"></div>
+    <div id="lookup-section" style="margin-top:24px;">
+      <input type="text" id="lookup-id" placeholder="Enter Transaction ID">
+      <button id="lookup-btn">Check Status</button>
+      <button id="webhook-btn">Simulate Webhook (Fail)</button>
+      <div id="lookup-result"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "payment-gateway-simulation",
+  "version": "1.0.0",
+  "description": "A professional Node.js payment gateway simulation with an Express backend and a simple frontend. Features:\r - Checkout page\r - Webhook endpoint\r - Payment status tracking\r - Clean UI, no comments",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
